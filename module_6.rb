@@ -39,10 +39,11 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
       instruction <<~MD
         Welcome people and introduce facilitator(s), producer and any observers and briefly explain their roles.
 
-        Point out this where this module is on the course overview on the flip
+        Point out where this module is on the course overview on the flip.
       MD
 
       spoken "We are on Module 6, where we consider the personal impact of the course and what you would like to have happen next."
+      spoken "We’ve covered State, Assumptions, Context, Listening with Curiosity, and Intentional Conversations over the past few weeks."
       spoken "If you are delivering the course to your own audience, you'll need to customise this module."
       spoken "We also wanted to create another way for people from the Better Conversations Community to connect and reconnect."
       spoken "You are welcome to come to any of the sessions again and observe the delivery team, and perhaps practice delivery with us, if that’s helpful."
@@ -56,59 +57,61 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
   block(BCF::FlightPlans::CommonBlocks::STATE_CHECKIN_TLM)
 
-  block(name: "Recap of the Course", lead_by: :fx2) do
+  block(name: "Fieldwork recap", lead_by: :fx2) do
     length 4
     section_comment "Gather comments in chat and pick out some examples"
 
     facilitator do
-      spoken "Let’s do a quick recap of Modules 1-5."
-      spoken "We explored State, Assumptions, Context, Listening with Curiosity and Intentional Conversations."
-      spoken "Please share only what you’d like to and put your answers in the chat, so we hear from everyone quickly."
-      spoken_exact "Thinking about what you explored on these modules…"
-      spoken_exact "What surprised you?"
-      spoken "If you’ve delivered the course recently, you can share observations from those experiences too."
+      spoken "Let’s do a quick recap of the fieldwork."
+      spoken "We explored Intentional Conversations last time."
 
-      instruction "If time, invite examples from 1-2 people."
+      spoken_exact <<~MD
+        Thinking about a conversation you’ve had that mattered to you:
+        - What did you intend for that conversation?
+        - What was the impact on you and the other person?
+      MD
+
+      spoken "Please share only what you’d like to and put your answers in the chat, so we hear from everyone quickly."
 
       handover "for BOR on personal impact"
     end
 
     producer do
       chat <<~CHAT
-        Thinking about what you explored on these modules…
+        Thinking about a conversation you’ve had that mattered to you:
 
-        What surprised you?
+        - What did you intend for that conversation?
+        - What was the impact on you and the other person?
       CHAT
-      
-      instruction "Prepare BORs in 2/3s for 8 minutes if not already done."
+
+      instruction "Prepare BORs in 2/3s for 6 minutes if not already done."
     end
 
   end
 
   block(name: "Breakout 1", lead_by: :fx1) do
-    length 10
+    length 8
     section_comment "(2 min briefing)"
 
     resources do
-      breakout_room(:bor_1, default_duration: 8, halfway_message: true)
+      breakout_room(:bor_1, default_duration: 6, halfway_message: true)
     end
 
     facilitator do
-      spoken "We’re going to send you into breakout rooms for 8 minutes to explore the impact the course has had on you personally."
-      spoken "There are some questions going into the chat that will help you discuss that impact. You don’t have to cover every question."
+      spoken "We’re going to send you into breakout rooms for 6 minutes to explore the impact the course has had on you personally."
+      spoken "There are some questions going into the chat that will help you discuss that impact."
       spoken "It should travel to the breakout room with you. If you are on a mobile device, you might want to take a note of it in case you can’t see it."
       spoken_exact <<~MD
-        Thinking of your personal experience of the course, and the conversations you have had recently:
+        Thinking of your experience of the Better Conversations course, and the conversations you have been having recently:
 
-        - What do you know now about having Better Conversations that you didn’t know before?
+        - What surprised you about this course?
         - What do you do differently now?
         - Knowing this, what difference does this make to you?
       MD
 
-      spoken_exact "Manage the time so everyone has a chance to contribute. You don’t have to cover every question."
-      spoken_exact "Please only share what you are comfortable sharing."
+      spoken_exact "Manage the time so everyone has a chance to contribute. Please only share what you are comfortable sharing."
       spoken "We will send a message into the rooms to let you know when you are halfway through the time."
-      spoken "When you come back, we will talk about the personal impact of the course and whether that has made a difference."
+      spoken "When you come back, we will talk about your experience of the course and what you might be doing differently."
       spoken "Any questions before we send you in?"
     end
 
@@ -116,25 +119,24 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
       instruction "Copy to chat when you hear the facilitator say this: "
 
       chat <<~CHAT
-        Thinking of your personal experience of the course, and the conversations you have had recently:
+        Thinking of your experience of the Better Conversations course, and the conversations you have been having recently:
 
-        - What do you know now about having Better Conversations that you didn’t know before?
+        - What surprised you about this course?
 
         - What do you do differently now?
 
         - Knowing this, what difference does this make to you?
 
-        Manage the time so everyone has a chance to contribute. You don’t have to cover every question.
-        Please only share what you are comfortable sharing.
+        Manage the time so everyone has a chance to contribute. Please only share what you are comfortable sharing.
       CHAT
 
-      instruction "When the facilitator has finished talking tell the group you are going to send them into BORs for 8 minutes"
+      instruction "When the facilitator has finished talking tell the group you are going to send them into BORs for 6 minutes"
       send_into_bor :bor_1
     end
   end
 
   block(name: "Unpack Breakout 1", lead_by: :fx1) do
-    length 6
+    length 8
 
     resources do
       flipchart(
@@ -147,8 +149,8 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
     facilitator do
       spoken "Let’s find out what you discovered:"
-      spoken_exact "What do you know now about the personal impact of Better Conversations?"
-      spoken_exact "Extend if appropriate:"
+      spoken_exact "What surprised you about the course?"
+      spoken_exact "What do you do differently now?"
       spoken_exact "Knowing that, what difference does that make, to you?"
 
       instruction "Facilitate brief discussion."
@@ -157,9 +159,10 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
     end
 
     producer do
-      instruction "Copy to chat when you hear the facilitator this:"
+      instruction "Copy to chat when you hear the facilitator say this:"
       chat <<~CHAT
-        - What do you know now about the personal impact of Better Conversations?
+        - What surprised you about the course?
+        - What do you do differently now?
         - Knowing that, what difference does that make, to you?
       CHAT
 

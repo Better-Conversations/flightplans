@@ -199,6 +199,8 @@ MODULE_1 = BCF::FlightPlans::ConventionalFlightPlan.build do
         What kind of conversation would you like to be better after this course? Give a label to these conversations. e.g. neighbour
       CHAT
 
+      instruction "Wait for the pause, then copy into chat"
+
       chat <<~CHAT
         How are these conversations are going for you? Give us a number on a scale of 0-10.
 

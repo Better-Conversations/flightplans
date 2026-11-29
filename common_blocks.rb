@@ -164,7 +164,7 @@ module BCF
         end
 
         # Initialize with relevant parameters
-        def initialize(facilitator_name, next_module_name, length:)
+        def initialize(facilitator_name, next_module_name, length:, next_module_description: nil)
           super() # Call the superclass constructor
 
           BCF::FlightPlans::Block::DSL.new(self) do
@@ -174,7 +174,11 @@ module BCF
 
             facilitator do
               spoken "If you have any further questions or anything you'd like to share, we will stay on the Zoom call for a few minutes now."
-              spoken "Otherwise, we will see you next time on the next module which will cover #{next_module_name}."
+              if next_module_description
+                spoken "Otherwise, we will see you next time on the next module, #{next_module_name}, #{next_module_description}."
+              else
+                spoken "Otherwise, we will see you next time on the next module which will cover #{next_module_name}."
+              end
               handover
             end
 

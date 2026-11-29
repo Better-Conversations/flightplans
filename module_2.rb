@@ -21,7 +21,7 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
     - Discuss where their own assumptions come from
     - Describe limiting and helpful assumptions they hold
-    - Explain how assumptions might lead to stereotyping and prejudice
+    - Explain how perceptions and assumptions might lead to stereotyping and prejudice
   MD
 
   # TODO The app should know if there's a demo or not because it'll be declared
@@ -138,7 +138,7 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
         We act on our thoughts or feelings. Often unconsciously reacting, sometimes consciously responding.
       MD
 
-      spoken "We are going to look at assumptions first and then how feelings can influence assumptions."
+      spoken "We are going to look at assumptions first and then how feelings influence us."
       handover "for the assumptions demo"
     end
 
@@ -215,6 +215,7 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
       spoken_exact "You will work in pairs or threes, with one person as the Chooser and the other(s) as the Asker(s).  You’re going to do what we just did."
       spoken "The exercise is going in the chat so it should travel to the breakout room with you. If you are on a mobile device, you might want to take a note of it in case you can’t see it."
       spoken_exact "The Chooser picks an object they can see but the Asker(s) can’t and says “I can see a ___” without showing the object."
+      instruction "Hold up a piece of paper to embed next instruction"
       spoken_exact "The Asker(s) draws their version of the object on a piece of paper, then shows it to the Chooser."
       spoken_exact <<~MD
         The Asker(s) asks just two or three of these questions of the Chooser about the object:
@@ -222,6 +223,7 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
         - Whereabouts is ___?
         - Is there anything else about ___?
       MD
+      instruction "Gesture to the piece of paper to embed next instruction"
       spoken_exact "The Asker(s) updates their drawings based on the Chooser’s answers, then shows them to the Chooser again."
       spoken_exact "The Chooser reveals the object and compares it with the Asker(s)’ drawings."
 
@@ -299,25 +301,29 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
       flipchart(
         :flip_2,
         comment: "Use flip to recap model",
-        description: "Use assumptions diagram to explain how feelings affect assumptions",
+        description: "Use assumptions diagram to explain how feelings colour all three steps",
         scribed_by: :fx1
       )
     end
 
     facilitator do
-      spoken "The reason we do this exercise is to show how easily and quickly we make assumptions. They may be right or wrong. They can change when we have new information."
+      spoken "The reason we do this exercise is to show how easily and quickly we make assumptions. They may be right or wrong. Assumptions can change when we have new information."
       spoken "We can easily verify whether we are right or wrong talking about a physical object."
-      spoken "It’s harder with abstract concepts like trust, fairness, justice and so on – this is where many misunderstanding occur between people."
+      spoken "It’s harder with abstract concepts like trust, fairness, justice and so on – this is where many misunderstandings occur between people, particularly where these are values someone holds dear."
       spoken "The questions we suggested: What kind of? Whereabouts? Anything else? are useful to test assumptions."
-      spoken "Let’s now think about how our feelings affect our assumptions."
+      spoken "Let’s now think about how our feelings affect us."
       instruction "Point to the middle step on the assumptions model"
       spoken "By feelings, I also mean sensations, emotions, and mood."
-      spoken "Our thinking processes are entwined with our feelings – we could say our thoughts are always coloured by our feelings."
-      spoken "This is why we use the traffic light model - red/amber(yellow)/green - on the middle step which is “I think/feel”"
-      instruction "Shade the “I think/feel step” on the diagram with red/orange/green pens (or use red/yellow/green Post-its or transparent sheets) to show what you mean."
-      spoken "Different emotions or feelings can affect our thinking differently."
+      spoken "Our thinking processes are inseparable from our feelings – we could say our thoughts are always coloured by our feelings."
+      instruction "Point to the top step"
+      spoken "And our feelings also colour what we notice or perceive through our senses."
+      spoken "Remember we have an internal sense of our body state, and we also use our external senses to navigate the world around us."
+      instruction "Point to the bottom step"
+      spoken "And feelings colour what we do and say and how we behave."
+      instruction "Shade the steps on the diagram with red/orange/green pens (or use red/yellow/green Post-its or transparent sheets) to show how feelings colour all the steps."
       spoken "For example, when we are in red, we might be more likely to perceive threat and act quickly."
-      spoken "When in green, we may be more creative in our thinking."
+      spoken "When in green, we may be more creative in our thinking and open to other people’s ideas."
+      spoken "This is why we use the traffic light model. In the next module we will talk more about how state is part of our context for the conversation."
       handover "to talk about assumptions and feelings breakout activity."
     end
   end
@@ -329,18 +335,18 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
     end
 
     facilitator do
-      spoken "We are going to put you in breakouts again for 6 minutes to talk about assumptions and feelings."
+      spoken "We are going to put you in breakouts again for 6 minutes to talk about how feelings affect how we think or perceive what’s happening in a conversation."
       spoken_exact "At the beginning of the module, we asked you to think about a conversation you had and your state around that conversation. You can talk about a different conversation if you like."
       spoken_exact <<~MD
         Briefly discuss:
         - What your state was during that conversation.
         - What you might have been assuming in that conversation.
-        - How your feelings related to your assumptions about the situation or person.
+        - How your feelings affected what you perceived or assumed about the situation or person.
       MD
 
       spoken_exact "Share only what you are comfortable sharing in the group."
       spoken_exact "Manage the time so everyone has a chance to answer the questions."
-      spoken_exact "We’ll talk about what you noticed about feelings and assumptions when you come back."
+      spoken_exact "We’ll talk about what you noticed about feelings, assumptions, and perceptions, when you come back."
       spoken "Any questions before we send you in?"
     end
 
@@ -353,7 +359,7 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
         Briefly discuss with each other:
         - What your state was during that conversation.
         - What you might have been assuming in that conversation.
-        - How your feelings related to your assumptions about the situation or person.
+        - How your feelings affected what you perceived or assumed about the situation or person.
 
         Manage the time so everyone has a chance to answer the questions.
       CHAT
@@ -370,13 +376,13 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
       flipchart(
         :flip_4,
         comment: "Summarise responses on flip, using people's words",
-        description: "Learnings on state and assumptions",
+        description: "Learnings on feelings, assumptions and perceptions",
         scribed_by: :fx1
       )
     end
 
     facilitator do
-      spoken_exact "What did you notice about feelings and assumptions?"
+      spoken_exact "What did you notice about feelings, assumptions, and perceptions?"
       spoken "Who's got something they want to share?"
       instruction "Facilitate brief discussion suggesting people can also put their answers in the chat. Aim for 2-3 examples, with one from the chat."
       handover "for reflections, fieldwork and close"
@@ -386,7 +392,7 @@ MODULE_2 = BCF::FlightPlans::ConventionalFlightPlan.build do
       instruction "Copy in chat (when you hear facilitator say this):"
 
       chat <<~CHAT
-        What did you notice about feelings and assumptions?
+        What did you notice about feelings, assumptions, and perceptions?
       CHAT
     end
   end

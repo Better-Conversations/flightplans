@@ -106,8 +106,10 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
       spoken "We've extended the sense and respond model to show that context affects all our sense-making and behaviour."
       spoken "Each of us brings our own context to conversations. And we take it into our future conversations, so our context can change over time."
       spoken "Context also determines _what_ assumptions we make. We can make different assumptions in different contexts."
-      spoken "As an example, imagine you were in the UK and you saw people carrying umbrellas. You might think it was going to rain."
-      spoken "Now imagine you are in a country in South Asia. If you saw people carrying umbrellas, they might be wanting to use them as parasols. If it was monsoon season, you might think the umbrella has a dual use."
+      spoken "As an example, imagine you're in the UK and you see people carrying umbrellas. You'd probably assume it was going to rain."
+      spoken "Now imagine you're in South Asia in hot, dry weather. The same umbrellas might be parasols, for shade from the sun."
+      spoken "Same object — different context, different meaning."
+      instruction "[Check participants’ understanding]"
       spoken "We have broken context down into 6 overlapping areas to help explain what it is."
 
       spoken <<~TYPST_SPOKEN
@@ -116,7 +118,7 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
         - _Socioculture_ (for example, relationships, group behaviour, cultural values and beliefs)
         - _History_ (for example, what’s happened in the past, what’s documented or recorded)
         - _Time_ (for example, time zone, whether it’s day or night)
-        - _Environment_ (for example, what’s going in the physical space you are in)
+        - _Environment_ (for example, what’s going on in the physical space you are in)
         - _Method_ (for example, the way you are communicating, the process for communicating)
       TYPST_SPOKEN
 
@@ -202,7 +204,7 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
       flipchart(
         :flip_3,
         comment: "Summarise responses on flip, using people's words",
-        description: "Learnings on context",
+        description: "Learnings on sharing context",
         scribed_by: :fx2
       )
     end
@@ -240,15 +242,15 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
       spoken "We are going to put you in breakouts again for 6 minutes to talk about this."
       spoken_exact "We are going to consider improving a conversation using the 6 elements of context: "
       spoken_exact "Psychobiology, Socioculture, History, Time, Environment, and Method."
-      spoken "Remember that context helps determine the assumptions we make."
+      spoken "Context helps determine the assumptions we make."
       spoken_exact "Think about a conversation you'd like to be better."
-      spoken "What you would like to have happen in that conversation?"
 
       instruction "[pause for thinking]"
 
       spoken_exact <<~MD
         - What might you have to consider about the other person’s context when preparing for your conversation with them?
         - How would you find out about their context before and during the conversation?
+        - What might you be missing about the other person because of your own context?
       MD
 
       spoken_exact "Manage the time so everyone has a chance to answer the questions."
@@ -269,6 +271,7 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
         - What might you have to consider about the other persons’ context when preparing for your conversation with them?
         - How would you find out about their context before and during the conversation?
+        - What might you be missing about the other person because of your own context?
 
         Manage the time so everyone has a chance to answer the questions.
       CHAT
@@ -279,13 +282,13 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
   end
 
   block(name: "Unpack Breakout#2 activity", lead_by: :fx1) do
-    length 7
+    length 11
 
     resources do
       flipchart(
         :flip_4,
         comment: "Summarise responses on flip, using people's words",
-        description: "Learnings on context",
+        description: "Learnings on using context",
         scribed_by: :fx2
       )
     end
@@ -296,42 +299,16 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
         When preparing for your conversation:
         - What might you have to consider about another person and their context?
         - How might you find out about their context before and during the conversation?
+        - What might you be missing about the other person because of your own context?
       MD
 
       instruction "Facilitate brief discussion suggesting people can also put their answers in the chat. Aim for 2-3 examples, with one from the chat."
 
       instruction "If there is time extend the discussion e.g.:"
 
-      spoken "Do you think it is easier to make assumptions about a someone you know well or someone you don’t know?"
+      spoken "Do you think it is easier to make assumptions about someone you know well or someone you don’t know?"
       spoken "What kind of assumptions might you make?"
-      spoken "How easy it to correct your assumptions?"
-    end
-
-    producer do
-      instruction "Copy in chat (when you hear facilitator say these):"
-
-      chat <<~CHAT
-        When preparing for your conversation:
-
-        - What might you have to consider about another person and their context?
-        - How might you find out about their context before and during the conversation? 
-      CHAT
-    end
-  end
-
-  block(name: "Link to state", lead_by: :fx1) do
-    length 5
-
-    facilitator do
-      spoken "Just to recap, there are six elements to context that affect each of us in our conversations:  Psychobiology, Socioculture, History, Time, Environment, and Method."
-      spoken "State is an important aspect of psychobiological context."
-      spoken "Context gives us a way of making meaning and understanding a situation.  It helps determine the assumptions we make."
-
-      spoken <<~MD
-        We’d like you to consider these questions, *thinking about what you know about state, assumptions and context*:
-        -	What will you do to manage your state before a conversation?
-        -	How might your context affect your state
-      MD
+      spoken "How easy is it to correct your assumptions?"
 
       instruction "Ask people to put answers in chat. Facilitate brief discussion if time."
       handover "for reflections, fieldwork and close"
@@ -341,38 +318,42 @@ MODULE_3 = BCF::FlightPlans::ConventionalFlightPlan.build do
       instruction "Copy in chat (when you hear facilitator say these):"
 
       chat <<~CHAT
-        6 elements of context: Psychobiology, Socioculture, History, Time, Environment, and Method.
+        When preparing for your conversation:
 
-        Thinking about what you know about state, assumptions and context:
-
-        - What will you do to manage your state before a conversation?
-        - How might your context affect your state?
+        - What might you have to consider about another person and their context?
+        - How might you find out about their context before and during the conversation?
+        - What might you be missing about the other person because of your own context?
       CHAT
     end
   end
 
   block(name: "Reflect on the learning in this session", lead_by: :fx2) do
-    length 5
+    length 6
 
     section_comment "Gather comments in chat and pick out some examples"
 
     facilitator do
-      spoken "We have covered the context in which our conversations take place today. Let’s reflect on what you know now."
+      spoken "We’ve touched on six elements of context that affect each of us in our conversations: Psychobiology, Socioculture, History, Time, Environment, and Method."
+      spoken "State is an important aspect of psychobiological context."
+      spoken "Context gives us a way of making meaning and understanding a situation. It plays into the assumptions we make."
+      spoken "We’d like you to reflect on these questions, and put your answers in the chat."
+
       spoken_exact <<~MD
-        Thinking about the conversations you are going to have in the next week, and what we have just learned on this module, please put in the chat:
+        Thinking about what you know about state, assumptions and context, and the conversations you are going to have in the next week:
+        - What are you noticing about state, assumptions and context?
         - What difference does understanding context make to having Better Conversations?
-        - What you will do differently now you know this?"
+        - What will you do differently now you know this?
       MD
 
-      instruction "Use chat to gather comments. If time permits, invite examples from 1-2 people."
-
+      instruction "Use chat to gather comments. If time permits, invite examples from 1-2 people, reinforcing the links between state, assumptions and context."
       spoken "There is space in the Course Handbook to capture any more thoughts you might have from today."
     end
 
     producer do
       chat <<~CHAT
-        Thinking about the conversations you are going to have in the next week, and what we have just learned on this module…
+        Thinking about what you know about state, assumptions and context, and the conversations you are going to have in the next week:
 
+        - What are you noticing about state, assumptions and context?
         - What difference does understanding context make to having Better Conversations?
         - What will you do differently now you know this?
       CHAT

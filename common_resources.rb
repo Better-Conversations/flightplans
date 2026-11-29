@@ -42,8 +42,9 @@ FIELDWORK[4] = [
 ]
 
 FIELDWORK[5] = [
-  "Something here",
-  "And something more"
+  "What matters to you and to others in the conversations you are having?",
+  "What are you intending to say or do in these conversations?",
+  "What impact does that have?"
 ]
 
 FIELDWORK[6] = [
