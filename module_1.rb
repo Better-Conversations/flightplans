@@ -47,11 +47,11 @@ MODULE_1 = BCF::FlightPlans::ConventionalFlightPlan.build do
     facilitator do
       instruction <<~MD
         Welcome people and introduce facilitator(s), producer and any observers and briefly explain their roles.
-
-        Explain that the course attendees are invited to learn any of these roles too, by working with the Foundation.
       MD
 
-      spoken "There are some contact details going in the chat if you need to get in touch. These are also in the Course Handbook"
+      spoken "There are some contact details going in the chat if you need to get in touch."
+
+      # TODO: The Course Handbook still lists the Foundation's contact details. Update it to point to the delivery team, then remove this note.
 
       spoken "Does everyone have experience with Zoom?"
 
@@ -82,9 +82,9 @@ MODULE_1 = BCF::FlightPlans::ConventionalFlightPlan.build do
         
       spoken "The five topics we'll cover are State, Assumptions, Context, Listening with Curiosity and Intentional Conversations."
 
-      spoken "The sixth module will consolidate the learning and explore what you would like to do next."
+      spoken "The sixth module will consolidate the learning and explore what you would like to take forward or pass on."
 
-      spoken "Please do also book in with us for an individual session around modules 5 or 6 to discuss next steps and how we can support you."
+      instruction "If you are offering individual follow-up sessions, invite people to book one around Modules 5 or 6."
 
       spoken "We will be following the same pattern of activities each time."
 
@@ -97,9 +97,9 @@ MODULE_1 = BCF::FlightPlans::ConventionalFlightPlan.build do
       instruction "Copy to chat when you hear facilitator mention contact details:"
 
       chat <<~CHAT
-        email:help@betterconversations.foundation
+        email: [Insert delivery team email]
 
-        phone: +44 118 234 9811
+        phone: [Insert phone number, optional]
       CHAT
 
       instruction "Copy to chat when the facilitator mentions location"
@@ -198,6 +198,8 @@ MODULE_1 = BCF::FlightPlans::ConventionalFlightPlan.build do
       chat <<~CHAT
         What kind of conversation would you like to be better after this course? Give a label to these conversations. e.g. neighbour
       CHAT
+
+      instruction "Wait for the pause, then copy into chat"
 
       chat <<~CHAT
         How are these conversations are going for you? Give us a number on a scale of 0-10.

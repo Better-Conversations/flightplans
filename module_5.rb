@@ -179,7 +179,7 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
         Swap blue intention and red/yellow/green impact Post-its around so the intention Post-it sits with they think/feel and impact Post-its sit with I think/feel
       MD
 
-      spoken "For example, think about ahen someone given you their opinion or some feedback, and you experience an amber/yellow or red state."
+      spoken "For example, think about when someone given you their opinion or some feedback, and you experience an amber/yellow or red state."
 
       handover "for exercise on intention and impact"
     end
@@ -307,7 +307,7 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
       spoken_exact "Briefly, what's the context?"
       spoken_exact "What's important here? For you and for them?"
-      spoken_exact "What would you like to have happen? Then what happens?"
+      spoken_exact "What would you like to have happen?"
       spoken_exact "What will you say or do?"
       spoken_exact "What might the impact be on them?"
 
@@ -317,7 +317,7 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
       spoken "We consider what’s important for both of you."
 
       instruction "Place a blue Post-it note labelled 'What would you like to have happen (OUTCOME)' over the ‘I think/feel’ step on the LHS"
-      spoken "This is the outcome you want from the conversation. What you'd like to have happen. Asking 'Then what happens?' extends this."
+      spoken "This is the outcome you want from the conversation. What you'd like to have happen."
 
       instruction "Place a blue Post-it note labelled 'What will you say or do (INTENTION)' between the ‘I think/feel' and 'I say/do’ steps on the LHS"
       spoken "This is what you plan to say or do in the conversation. Your intention."
@@ -352,8 +352,8 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
         Help each other prepare for that conversation. Ask each other these questions:
 
         - Briefly, what's the context?
-        - What's important here? For you and for them?
-        - What would you like to have happen? Then what happens?
+        - What's important here, for you and for them?
+        - What would you like to have happen?
         - What will you say or do?
         - What might the impact be on them?
 
@@ -361,7 +361,7 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
       MD
 
       spoken "Please share only what you feel comfortable sharing in the group when we come back into the main room."
-      spoken "When you return, we will briefly share the impact of using these questions to prepare for a conversation."
+      spoken "When you return, we will briefly discuss how this process might help prepare for a conversation."
       spoken "Any questions before we send you in?"
     end
 
@@ -371,8 +371,8 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
         Help each other prepare for that conversation. Ask each other these questions:
 
         - Briefly, what's the context?
-        - What's important here? For you and for them?
-        - What would you like to have happen? Then what happens?
+        - What's important here, for you and for them?
+        - What would you like to have happen?
         - What will you say or do?
         - What might the impact be on them?
 
@@ -412,7 +412,7 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
         - **What might be the benefits of using this process?**
       MD
       
-      handover "for reflections and close"
+      handover "for reflections, fieldwork and close"
     end
 
     producer do
@@ -425,7 +425,7 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
   end
 
   block(name: "Reflect on learning in this session", lead_by: :fx1) do
-    length 6
+    length 5
     section_comment "Gather comments in chat and pick out some examples"
 
     facilitator do
@@ -447,35 +447,14 @@ MODULE_5 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
   end
 
-  block(name: "Closing", lead_by: :fx1) do
-    length 2
+  block(BCF::FlightPlans::CommonBlocks::Fieldwork.new(
+    BCF::FlightPlans::CommonResources::FIELDWORK[5],
+    id: :intentional_conversations_fieldwork,
+    description: "",
+    length: 2
+  ), lead_by: :fx1)
 
-    facilitator do
-      spoken "There’s no fieldwork for this module, however you can practice preparing for intentional conversations using the guidance in the handbook."
-
-      spoken "There's a link in the chat to the Better Conversations Community - please do visit it if you haven't already. We are here to help!"
-
-      spoken <<~MD
-        Our sixth and final module on Applications will:
-
-         - Consolidate Modules 1-5
-         - Discuss next steps for you and how we can support you
-      MD
-
-      spoken "If you have any further questions or anything you’d like to share, we will stay on the Zoom call for a few minutes after the session finished."
-
-      handover
-    end
-
-    producer do
-      chat <<~CHAT
-        Please visit our community [Better Conversations Community](https://community.betterconversations.foundation/) and join the conversations there. We're here to help!
-      CHAT
-
-      instruction "If leaving the session early, make facilitator a host first."
-    end
-
-  end
+  block(BCF::FlightPlans::CommonBlocks::Closing.new(:fx1, "Applications", length: 1, next_module_description: "which consolidates the course and considers next steps"))
 
   instruction_ends
 
