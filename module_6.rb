@@ -12,7 +12,7 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
   learning_outcomes <<~MD
     Learners will be able to:
       -	Describe the personal impact of the Better Conversations course
-      -	Explain what they would like to have happen now
+      -	Identify what they would like to take forward or pass on
 
       Suggested learning outcomes for further trainings/interventions
       -	Follow up with individual meetings on next steps
@@ -42,11 +42,8 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
         Point out where this module is on the course overview on the flip.
       MD
 
-      spoken "We are on Module 6, where we consider the personal impact of the course and what you would like to have happen next."
+      spoken "We are on Module 6, where we consider the personal impact of the course and what you would like to take forward or pass on."
       spoken "We’ve covered State, Assumptions, Context, Listening with Curiosity, and Intentional Conversations over the past few weeks."
-      spoken "If you are delivering the course to your own audience, you'll need to customise this module."
-      spoken "We also wanted to create another way for people from the Better Conversations Community to connect and reconnect."
-      spoken "You are welcome to come to any of the sessions again and observe the delivery team, and perhaps practice delivery with us, if that’s helpful."
 
       instruction "Go through agenda on flip"
     end
@@ -155,7 +152,7 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
       instruction "Facilitate brief discussion."
 
-      handover "for discussion of Foundation model"
+      handover "for the section on Better Conversations"
     end
 
     producer do
@@ -170,50 +167,31 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
     end
   end
 
-  block(name: "Foundation Model", lead_by: :sponsor) do
+  block(name: "About Better Conversations", lead_by: :sponsor) do
     length 8
 
-    resources do
-      flipchart(
-        :flip_3,
-        comment: "Use flip to explain model",
-        description: "Foundation Model (pre-prepared)",
-        scribed_by: :sponsor
-      )
-    end
-
     facilitator do
-      spoken "Thank you for giving up your time over the last few weeks. And thank you to those of you coming back to add your voice to the discussion."
-      spoken "You’ll need to customise this section if you are delivering the course for your own audience. You could introduce your other offerings, or link back to project goals, organisational strategy etc."
-      
-      spoken "As an example, we'll share a little more about our strategy and approach."
+      instruction "Customise this section and the rest of the module for your own audience. What you cover here shapes the questions in Breakout 2 and the close. The rest of the module follows our example format and script."
+      instruction "You could introduce your other offerings, or link back to project goals, organisational strategy etc."
+      instruction "The spoken lines below are example text written from the Foundation's perspective. Replace them with your own."
 
-      instruction "Go through the Foundation model on flip"
-      spoken "There's three main components to this: the Foundation, our Partners and the Community."
+      spoken "Thank you for giving up your time over the last few weeks."
 
-      instruction "Point to the Foundation."
-      spoken "We believe in the power of conversation to change the world for the better. And we know that needs to start with us. So we've created the non-profit Foundation to support the work we do."
-    
-      spoken "We also know that learning these skills needs to be more accessible. We are inspired by the open source movement and the way it has revolutionised the software industry."
-      spoken "We've adopted that approach. That's why we run these Experience Courses and make the course materials freely available."
-
-      instruction "Point to Partners"
-      
-      spoken "We are looking for like-minded people to advocate for better conversations."
+      spoken "We'll share a little about where this course comes from."
+      spoken "We believe in the power of conversation to change the world for the better. The non-profit Better Conversations Foundation was formed to support this course."
+      spoken "We also know that learning these skills needs to be more accessible. We were inspired by the open source movement and the way it has revolutionised the software industry, so the course materials are freely available."
       spoken "You can use the course materials freely, under a Creative Commons licence. You can also modify them to suit your audience. And take as much or as little from them as you need."
-      spoken "You can come back and observe any session, where you join our team setup and debrief before and after the session and talk to us about how we deliver the course."
-      spoken "You can also practice delivering with us on a voluntary basis. It’s a great way to get some experience before you deliver your own course."
-      spoken "You are free to deliver this into your own organisation or to deliver the course on a commerical basis (we don't charge you for that)."
-
-      instruction "Point to Community"
-      spoken "We are growing a network of people who want to make a difference in their communities, teams and organisations. It's a lovely tribe."
-      spoken "The community is open to everyone who's attended these sessions."
-      spoken "It's a place to get help, support and advice. And to meet other people who are interested in having better conversations."
-      spoken "If you've enjoyed this experience and want to hang out with us and support our efforts, we'd love to have you there."
+      spoken "You are free to deliver the course in your own organisation or on a commercial basis."
+      spoken "You can find the course materials and more information on the Better Conversations website. There’s a link going into the chat."
 
       spoken "Any questions on this before we move on?"
 
-      handover "for BOR on next steps"
+      handover "for BOR on what to pass on"
+    end
+
+    producer do
+      instruction "Copy to chat when the facilitator mentions the website:"
+      chat "https://betterconversations.foundation"
     end
 
   end
@@ -227,14 +205,15 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
     end
 
     facilitator do
+      instruction "Example questions: adapt these to your customisation."
       spoken "We are going to put you into breakouts again. You will have 8 minutes to discuss these suggested questions."
 
       spoken_exact <<~MD
-        Thinking about using and/or delivering Better Conversations:
+        Thinking about your experience of the course, and the conversations you've been having:
 
-        - What was the impact on you when you learned more about our intentions for Better Conversations?
-        - What would you like to do now?
-        - What support do you need for that to happen?
+        - What was the most valuable aspect of this course for you?
+        - What is one thing you'd change about the course?
+        - Is there anything from this course you'd like to pass on to others?
       MD
 
       spoken_exact "Manage the time so everyone has a chance to reflect on the questions. Please only share what you are comfortable sharing."
@@ -245,17 +224,17 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
 
     producer do
       chat <<~CHAT
-        Thinking about using and/or delivering Better Conversations:
+        Thinking about your experience of the course, and the conversations you've been having:
 
-        - What was the impact on you when you learned more about our intentions for Better Conversations?
-        - What would you like to do now?
-        - What support do you need for that to happen?
+        - What was the most valuable aspect of this course for you?
+        - What is one thing you'd change about the course?
+        - Is there anything from this course you'd like to pass on to others?
 
         Manage the time so everyone has a chance to reflect on the questions. Please only share what you are comfortable sharing.
       CHAT
 
       instruction <<~MD
-        When the facilitator has finished giving the instructions/answering questions. tell the group you are going to send them into BORs for 8 minutes
+        When the facilitator has finished giving the instructions/answering questions, tell the group you are going to send them into BORs for 8 minutes
       MD
 
       send_into_bor :bor_2
@@ -264,84 +243,52 @@ MODULE_6 = BCF::FlightPlans::ConventionalFlightPlan.build do
   end
 
   block(name: "Unpack Breakout 2", lead_by: :fx2) do
-    length 7
+    length 10
 
     resources do
       flipchart(
-        :flip_4,
+        :flip_3,
         comment: "Summarise responses on flip, using people's words",
-        description: "What would you would like to do now?",
+        description: "Most valuable aspects and suggested changes",
         scribed_by: :fx1
       )
     end
     facilitator do
-      spoken "Let’s get some thoughts from you on what might happen next for you."
-      spoken_exact "What would you like to do now?"
-      spoken_exact "What support do you need for that to happen?"
+      spoken "Let’s find out what you discussed."
+      spoken_exact "What was the most valuable aspect of this course for you?"
+      spoken_exact "What is one thing you'd change about the course?"
 
-      instruction "Facilitate brief discussion suggesting people can also put their answers in the chat. Aim for 2-3 examples, with one from the chat."
+      instruction "Facilitate brief discussion suggesting people can also put their answers in the chat. Aim for 2-3 examples of each, with one from the chat."
 
-      handover "for reflections and close"
+      spoken "And is there anything from the course you'd like to pass on to others?"
+
+      handover "to close the session"
     end
 
     producer do
       chat <<~CHAT
-        - What would you like to do now?
-        - What support do you need for that to happen?
-      CHAT
-    end
-
-  end
-
-  block(name: "Reflect on learning in this session", lead_by: :fx1) do
-    length 6
-    section_comment "Gather comments in chat and pick out some examples"
-
-    facilitator do
-      spoken "We are near the end of this module and our course. We’d like to thank you all, and our Faculty for enabling these conversations – we hope you’ll take something from the course and share it with your family, friends, teams or organisations."
-      spoken "We hope that you understand a little more about the Foundation and what we do now. We are all volunteers and hopefully we can achieve more working together."
-
-      spoken "These Experience Courses are invite-only and the invites can come from you as well!"
-      spoken "There's a link going into the chat to your own referral code to invite friends and family to attend these Experience Courses. Use it as many times as you like. It would really help us fill more courses for people who want to practice delivery."
-
-      spoken "We’d love to continue the conversations in the community as well. You can ask for support and look for extra resources posted there too. There’s a link going in the chat for that as well."
-
-      spoken "Are there any questions before we close the session?"
-
-      instruction "Facilitate brief discussion if time allows suggesting people can also put their answers in the chat."
-    end
-
-    producer do
-      instruction "Copy to chat when you hear facilitator say this:"
-
-      chat <<~CHAT
-        https://bettercourses.org/participant/referral
-      CHAT
-
-      instruction "Copy to chat when facilitator mentions this:"
-
-      chat <<~CHAT
-        https://community.betterconversations.foundation/
+        - What was the most valuable aspect of this course for you?
+        - What is one thing you'd change about the course?
+        - Is there anything from this course you'd like to pass on to others?
       CHAT
     end
 
   end
 
   block(name: "Close", lead_by: :fx1) do
-    length 1
+    length 4
 
     facilitator do
+      spoken "We are near the end of this module and our course. We’d like to thank you all for taking part in these conversations."
+      spoken "We hope you’ll take something from the course and share it with your family, friends, teams or organisations."
+      spoken "Are there any questions before we close the session?"
       spoken "There’s no fieldwork for this module."
-      spoken "If you are interested in a certificate of attendance and badge you can display on LinkedIn, please email us or let us know in the chat."
-      spoken "We'd appreciate any testimonials you could give us. Again, please let us know if you can do that."
-      spoken "If you have any further questions or anything you’d like to share today, we will stay on the Zoom call for a few minutes after the session has finished"
+      spoken "If you have any further questions or anything you’d like to share today, we will stay on the Zoom call for a few minutes after the session has finished."
 
       handover
     end
 
     producer do
-      chat "Please email hello@betterconversations.foundation for a certificate of attendance and badge, and/or if you'd like to give us testimonial."
-
       instruction "If leaving the session early, make facilitator a host first"
     end
   end

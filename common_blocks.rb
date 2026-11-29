@@ -109,7 +109,7 @@ module BCF
 
         facilitator do
           instruction "Thank the facilitators and producer"
-          instruction "Mention to attendees that they are here to learn to deliver the course, as well as experience it as an attendee"
+          instruction "If attendees are also learning to deliver the course, remind them that they are here to learn to deliver it as well as experience it."
           instruction "Let attendees know that the session is finished and thank them."
           instruction "Say they are welcome to stay for 15 minutes or so if they have any questions for the team or any insights they’d like to share. After that the delivery team will debrief."
           instruction "Facilitate discussion with attendees"
